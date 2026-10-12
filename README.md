@@ -1,27 +1,99 @@
-# 💫 About Me
+# Hi, I'm Nguyễn Đình Thanh 👋
 
-## Hi, I’m Nguyễn Đình Thanh 👋
+I'm a **Full-stack Web Developer** with a strong focus on **Java backend development**, now building across **Spring Boot, React, Next.js, and TypeScript**.
 
-I’m a **Full-stack Web Developer** focused on building reliable web applications with strong foundations in **Java backend development, REST APIs, database design, and clean architecture**.
+I enjoy turning practical requirements into usable products — from booking platforms and mentor marketplaces to learning tools and movie streaming applications. My work combines **REST APIs, database design, authentication, business workflows, and responsive interfaces**.
 
-I enjoy turning practical requirements into usable products, including **booking platforms, e-commerce systems, authentication features, and management systems**.
+Beyond development, I mentor students through **1:1 programming support**, helping them strengthen their fundamentals and problem-solving skills.
 
-Beyond development, I also mentor students through **1:1 tutoring**, helping them strengthen programming fundamentals and problem-solving skills.
+- 💼 Building full-stack applications with Java, Spring Boot, React, and Next.js
+- 🤖 Integrating AI into learning experiences, with structured responses and provider fallback
+- 🛠 Working with authentication, payments, real-time communication, and data reporting
+- 🌱 Exploring Flutter, cloud automation, and practical system design
+- 👨‍🏫 Supporting students through 1:1 programming mentorship
+- 🏆 Top 100 Outstanding Student at FPT University
+- 🎯 Interested in backend engineering and scalable web systems
 
-• 💼 Building Java Web and full-stack applications  
-• 🛠 Skilled in MVC, REST APIs, database design, authentication, and clean code  
-• 🧠 Strengthening my skills in Spring Boot, React, system design, and microservices  
-• 👨‍🏫 Mentoring students through 1:1 programming support  
-• 🏆 Top 100 Outstanding Student at FPT University  
-• 🎯 Interested in backend engineering and scalable web systems  
-• ✉️ Contact: nguyendinhthanh.it@gmail.com
+[Email](mailto:nguyendinhthanh.it@gmail.com) · [LinkedIn](https://www.linkedin.com/in/nguyendinhthanh-it/)
 
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Apache Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=Apache%20Maven&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black) ![Apache Ant](https://img.shields.io/badge/Apache%20Ant-A81C7D?style=for-the-badge&logo=Apache%20Ant&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![RabbitMQ](https://img.shields.io/badge/rabbitmq-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Thymeleaf](https://img.shields.io/badge/Thymeleaf-%23005C0F.svg?style=for-the-badge&logo=Thymeleaf&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=for-the-badge&logo=selenium&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white)
+## 🛠 Engineering Focus
 
-# ✨ Featured Projects
+| Area | What I've been working on |
+| --- | --- |
+| Backend & business workflows | Layered Spring Boot APIs, modular monoliths, role and ownership checks, contracts, wallet and escrow lifecycles |
+| Frontend engineering | React and Next.js interfaces, TypeScript API integration, state management, validated forms, and responsive layouts |
+| Applied AI | Server-side Gemini/Groq integration, structured output validation, caching, timeouts, and provider fallback in [PhiloTarot](https://github.com/nguyendinhthanhh/PhiloTarot) |
+| Streaming & service integration | HLS playback, stream tokens, catalog/search APIs, and admin workflows in a Spring Cloud team project |
+| Analytics & reporting | Revenue and order reports, dashboard charts, and Excel export in the [E-commerce Platform](https://github.com/nguyendinhthanhh/ecommerce-platform) team project |
+| Testing & delivery | Unit tests, integration test tooling, JaCoCo coverage, GitHub Actions, Docker, and cloud provisioning scripts |
 
-| Project | Description | Tech Stack |
-|---|---|---|
-| 🏸 [Badminton Booking System](https://github.com/nguyendinhthanhh/badminton-booking-system) | A full-stack booking platform for managing badminton court reservations, schedules, users, and booking workflows. | Java, Spring Boot, React, SQL Server, REST APIs |
-| 🛒 [E-commerce Platform](https://github.com/nguyendinhthanhh/ecommerce-platform) | A full-stack e-commerce application focused on product management, authentication, shopping flows, and backend API development. | Java, Spring Boot, React, SQL Server, REST APIs |
+## 💻 Tech Stack
+
+### Languages
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+
+### Backend
+
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=nodedotjs&logoColor=white)
+
+Spring Data JPA · Spring Cloud · REST APIs · JWT · OAuth2/OIDC · WebSocket/STOMP · MapStruct · OpenAPI/Swagger
+
+### Frontend
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+
+React Router · React Query · Zustand · React Hook Form · Zod · Motion · Chart.js
+
+### Data & Infrastructure
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-0DB7ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2671E5?style=for-the-badge&logo=githubactions&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+
+Flyway · Maven · JUnit · Testcontainers · JaCoCo · Apache POI · Git · Postman
+
+<details>
+<summary>More technologies I've explored</summary>
+
+Flutter · Dart · SQLite · Provider · Python · Pygame · Bash · Oracle Cloud Infrastructure
+
+AWS · Azure · Google Cloud · MySQL · MongoDB · MariaDB · Bootstrap · HTML/CSS · Thymeleaf · React Native · Socket.io · Apache · Tomcat · Ant · GitLab · Arduino · Cisco · Jira · Selenium · Canva
+
+</details>
+
+## 🎓 MentorQuiz — Learn, Practice, Feel Prepared
+
+[**Visit MentorQuiz → mentorquiz.me**](https://mentorquiz.me/)
+
+**MentorQuiz** is a learning and quiz practice website designed to help students reinforce their knowledge and prepare for exams with greater confidence. It offers a place to review what you've learned, practice multiple-choice questions, and build a more consistent study routine.
+
+*Built around a simple goal: making revision more approachable and helping students feel better prepared, one practice session at a time.*
+
+## ✨ Featured Projects
+
+| Project | Highlights | Tech Stack |
+| --- | --- | --- |
+| 🤝 **Mentor X** — [Backend](https://github.com/nguyendinhthanhh/mentorx-be) · [Frontend](https://github.com/nguyendinhthanhh/mentorx-fe) | Mentor marketplace with job proposals, negotiation, contracts, wallet/escrow workflows, messaging, and admin moderation. | Java, Spring Boot, React, TypeScript, PostgreSQL, Redis, WebSocket |
+| 🎬 [**Movie Recommendation System (LauPhim)**](https://github.com/nguyendinhthanhh/MovieRecomendSystem) | Team project. My contributions include HLS playback and stream tokens, catalog/search APIs, watchlists, and admin interfaces. | Java, Spring Boot, Spring Cloud, Next.js, TypeScript, PostgreSQL, Kafka, hls.js |
+| 🃏 [**PhiloTarot**](https://github.com/nguyendinhthanhh/PhiloTarot) · [Live](https://philo-tarot.vercel.app/) | Interactive philosophy learning and reflection, with Gemini/Groq routing, validated AI responses, session history, and shareable cards. | Next.js, React, TypeScript, Tailwind CSS, Zod, Gemini, Groq |
+| 🏸 [**Badminton Booking System**](https://github.com/nguyendinhthanhh/badminton-booking-system) | Court reservations, scheduling, equipment rentals, role-based access, and booking administration. | Java, Spring Boot, React, PostgreSQL/SQL Server, REST APIs |
+| 🛒 [**E-commerce Platform**](https://github.com/nguyendinhthanhh/ecommerce-platform) | Team marketplace project. My focus: sales analytics, order/revenue reporting, dashboard charts, and Excel export. | Java, Spring Boot, React, PostgreSQL, Chart.js, Apache POI |
+| 🏛️ [**Philosopher Advisor**](https://github.com/nguyendinhthanhh/Philosopher-Advisor) · [Live](https://philosopher-advisor.vercel.app/) | AI-assisted philosophy learning with interactive modules, quizzes, a conversational companion, and animated interfaces. | React, Node.js, Vite, Tailwind CSS, Motion, Vercel Functions |
+
+### 🌱 Further Explorations
+
+- 📱 [**MemoQuest**](https://github.com/nguyendinhthanhh/memoquest-flutter) — Flutter study app with notes, flashcards, quizzes, SQLite storage, progress tracking, and reminders.
+- ☁️ [**OCI A1 Autoprovision**](https://github.com/nguyendinhthanhh/oci-a1-autoprovision) — Bash and GitHub Actions automation for checking OCI capacity and provisioning an A1 instance.
+- 📊 [**Alpha Corp Capital Cycle**](https://github.com/nguyendinhthanhh/alpha-corp-capital-cycle) — Interactive learning through economic simulations, quizzes, and visual storytelling.
+- 🏎️ [**Python Racing Game**](https://github.com/nguyendinhthanhh/carRacing-python) — A Pygame project exploring game loops, procedural hazards, and visual effects.
